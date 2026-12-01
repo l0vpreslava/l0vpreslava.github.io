@@ -1,0 +1,13 @@
+{
+  "extends": "$app/tsconfig.json",
+  "compilerOptions": {
+    "strict": true,
+    "skipLibCheck": true
+  },
+  "include": [
+    "src/**/*.svelte",
+    "src/**/*.ts",
+    "src/**/*.js",
+    "vite.config.js"
+  ]
+}
