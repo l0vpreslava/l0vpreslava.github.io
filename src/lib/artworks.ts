@@ -26,11 +26,8 @@ const archive: Artwork[] = [
 	{ id: 'winter-ribbon', title: 'Winter Ribbon', date: '2026-07-16', alt: 'Blue-haired character in red-and-white winter clothing holding a curled ribbon', position: '50% 30%', tags: ['Full Render', 'Half-body'] },
 	{ id: 'lavender-bunny', title: 'Lavender Bunny', date: '2026-03-13', alt: 'A standing lavender-haired character with bunny ears on a white ground', tags: ['Full Render', 'Full-body', 'Character design', 'Simple BG'] },
 	{ id: 'lounge', title: 'First Class Lounge', date: '2026-03-13', alt: 'A dark-haired character seated in a sunlit lounge with wide blue windows', position: '56% 50%', tags: ['Full Render', 'Full-body', 'Complex BG'] },
-	{ id: 'moonlit', title: 'Under the Moon', date: '2026-03-13', alt: 'A pink-haired character under a deep blue night sky', position: '65% 50%', tags: ['Full Render', 'Half-body', 'Complex BG'] },
 	{ id: 'boardwalk', title: 'Boardwalk Sunset', date: '2026-03-13', alt: 'A silver-haired character on a seaside boardwalk at sunset', position: '37% 50%', tags: ['Full Render', 'Half-body', 'Complex BG'] },
-	{ id: 'dark-maid', title: 'l0vpre · Maid Portrait', date: '2025-07-12', alt: 'A portrait of l0vpre in a ruffled maid outfit with vivid raspberry hair accents', position: '50% 34%', tags: ['Full Render', 'Portrait', 'Half-body', 'Simple BG', 'OC'] },
-	{ id: 'valkyrie', title: 'Valkyrie of the Hourglass', date: '2025-04-13', alt: 'A winged figure in an ornate red interior beneath an hourglass', tags: ['Full Render', 'Full-body', 'Complex BG'] },
-	{ id: 'poolside', title: 'Poolside', date: '2025-03-13', alt: 'A dark-haired character against blue pool water', position: '50% 30%', tags: ['Full Render', 'Half-body', 'Complex BG'] }
+	{ id: 'dark-maid', title: 'l0vpre · Maid Portrait', date: '2025-07-12', alt: 'A portrait of l0vpre in a ruffled maid outfit with vivid raspberry hair accents', position: '50% 34%', tags: ['Full Render', 'Portrait', 'Half-body', 'Simple BG', 'OC'] }
 ];
 
 export const artworks = archive.sort((first, second) => second.date.localeCompare(first.date));

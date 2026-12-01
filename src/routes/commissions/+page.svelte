@@ -2,7 +2,7 @@
   import { tick } from 'svelte';
 
   const framings = [
-    { name: 'Headshot', description: 'Shoulders-up portrait', price: 1500, image: 'poolside', crop: '14%' },
+    { name: 'Headshot', description: 'Shoulders-up portrait', price: 1500, image: 'dark-maid', crop: '25%' },
     { name: 'Half body', description: 'Waist-up illustration', price: 3000, image: 'crimson-slacks', crop: '18%' },
     { name: 'Full body', description: 'Head-to-toe illustration', price: 4000, image: 'daylight', crop: '30%' }
   ];
@@ -394,6 +394,7 @@
   .tier-option.is-selected .tier-check {
     background: var(--accent);
     border-color: var(--accent);
+    color: var(--btn-ink);
     opacity: 1;
   }
 
@@ -456,7 +457,7 @@
 
   .stepper-btn:hover:not(:disabled) {
     background: var(--accent);
-    color: #fff;
+    color: var(--btn-ink);
   }
 
   .stepper-btn:disabled { opacity: 0.35; cursor: not-allowed; }
@@ -581,7 +582,7 @@
 
   .toggle-row input:checked + .toggle-switch::after {
     transform: translateX(20px);
-    background: #fff;
+    background: var(--btn-ink);
   }
 
   .notes-input {

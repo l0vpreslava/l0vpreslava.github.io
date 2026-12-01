@@ -23,7 +23,7 @@
   afterNavigate(() => { if (menu) menu.open = false; });
 
   function closeOnEscape(event: KeyboardEvent) {
-    if (event.key === 'Escape' && menu.open) {
+    if (event.key === 'Escape' && menu?.open) {
       menu.open = false;
       menu.querySelector('summary')?.focus();
     }
@@ -31,12 +31,9 @@
 </script>
 
 <svelte:head>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Syne:wght@700;800&amp;display=swap" />
   <meta property="og:site_name" content="l0vpre · Digital illustrator" />
   <meta property="og:type" content="website" />
-  <meta property="og:image" content="https://l0vpreslava.github.io/images/nocturne.webp" />
+  <meta property="og:image" content="https://l0vpreslava.github.io/art/painted-window-thumb.webp" />
 </svelte:head>
 
 <svelte:window onkeydown={closeOnEscape} />
@@ -46,21 +43,23 @@
   {/each}
 {/snippet}
 <a class="skip" href="#main">Skip to content</a>
-<div class="ambient-bg" aria-hidden="true"></div>
 <header class="site-header">
   <div class="container header-inner">
-    <div class="header-left">
-      <button type="button" class="theme-toggle" aria-label="Light theme" aria-pressed={current === 'light'} title="Switch theme and persona" onclick={() => setTheme(current === 'dark' ? 'light' : 'dark')}>
-        <span class="theme-toggle-orb" aria-hidden="true">{current === 'dark' ? '☾' : '☀'}</span>
-        <span class="theme-toggle-label">{current === 'dark' ? 'l0vpre' : 'l0vpreslava'}</span>
-      </button>
-      <a href="/" class="brand-mark" aria-label="Artist home"><span>l0vpre<NameSuffix /></span><span class="brand-dot" aria-hidden="true">✦</span></a>
-    </div>
+    <a href="/" class="brand-mark" aria-label="Artist home"><span>l0vpre<NameSuffix /></span><span class="brand-dot" aria-hidden="true">✦</span></a>
 
     <nav class="site-nav" aria-label="Primary navigation">{@render navigationLinks()}</nav>
 
     <div class="header-right">
-      <a href="/commissions/" class="status-chip"><span aria-hidden="true">✦</span>Commission info</a>
+      <button type="button" class="theme-toggle" aria-label="Light theme" aria-pressed={current === 'light'} title={current === 'dark' ? 'Switch to light theme' : 'Switch to dark theme'} onclick={() => setTheme(current === 'dark' ? 'light' : 'dark')}>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          {#if current === 'dark'}
+            <path d="M20.9 13.35A9 9 0 0 1 10.65 3.1a9 9 0 1 0 10.25 10.25Z" />
+          {:else}
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42m0-14.14-1.42 1.42m-11.3 11.3-1.42 1.42" />
+          {/if}
+        </svg>
+      </button>
       <details class="mobile-menu" bind:this={menu}>
         <summary class="mobile-menu-btn" aria-label="Navigation menu">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>

@@ -373,6 +373,7 @@
 
 .lightbox-nav:hover {
   background: var(--accent);
+  color: var(--btn-ink);
   transform: translateY(-50%) scale(1.06);
 }
 
@@ -396,7 +397,10 @@
   transition: background-color 0.2s ease;
 }
 
-.lightbox-close:hover { background: var(--accent); }
+.lightbox-close:hover {
+  background: var(--accent);
+  color: var(--btn-ink);
+}
 
 .lightbox-caption {
   padding: 16px 22px;
@@ -448,7 +452,7 @@
 .lightbox-tag-btn:hover {
   background: var(--accent);
   border-color: var(--accent);
-  color: #fff;
+  color: var(--btn-ink);
 }
 .lightbox-dialog::backdrop {
   background: rgba(8, 6, 12, .87);
